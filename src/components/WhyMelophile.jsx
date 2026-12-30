@@ -1,31 +1,9 @@
-// const benefits = [
-//   {
-//     number: "01",
-//     title: "Personalized attention",
-//     text: "Individual guidance to help every student learn comfortably at their own pace.",
-//   },
-//   {
-//     number: "02",
-//     title: "Strong musical foundation",
-//     text: "Build essential musical skills step by step with a structured approach to learning.",
-//   },
-//   {
-//     number: "03",
-//     title: "Creativity & composition",
-//     text: "Develop your musical ear, creativity and confidence to express your own ideas.",
-//   },
-//   {
-//     number: "04",
-//     title: "Learn, perform & grow",
-//     text: "Prepare for music exams, improve your performance skills and take part in competitions.",
-//   },
-// ];
 
 const benefits = [
   {
     number: "01",
-    title: "30 Hours Every Month",
-    text: "Use your monthly learning hours according to your own schedule and practice at your own pace.",
+    title: "Open 7 Days a Week",
+    text: "Our classes are open throughout the week, giving students the flexibility to plan their learning around their schedule.",
   },
   {
     number: "02",
@@ -46,6 +24,11 @@ const benefits = [
     number: "05",
     title: "Personal Guidance",
     text: "Get guidance based on your current level, learning pace and musical goals.",
+  },
+  {
+    number: "06",
+    title: "Music Exam Preparation",
+    text: "Receive structured guidance and preparation to work towards music examinations and achieve your musical goals.",
   },
 ];
 

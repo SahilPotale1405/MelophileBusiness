@@ -245,6 +245,7 @@ a {
 }
 
 
+
 /* =========================
    WHY MELOPHILE
    ========================= */
@@ -252,45 +253,55 @@ a {
 .benefits {
   padding: 100px 12%;
   background: #f8f3e9;
+  color: #101b2b;
 }
 
 .benefits h2 {
   max-width: 760px;
-
   margin: 0;
 
   font-family: "Playfair Display", serif;
   font-size: clamp(2.3rem, 5vw, 4.5rem);
-
   line-height: 1.1;
 }
 
+/* Benefits Grid */
+
 .benefit-grid {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 
   margin-top: 40px;
 
   border-top: 1px solid #d9c9ac;
 }
 
+/* Individual Benefit */
+
 .benefit-card {
-  padding: 38px 26px 34px 0;
+  padding: 30px 26px 32px 0;
   margin-right: 26px;
 
-  border-bottom: none;
+  border-bottom: 1px solid #d9c9ac;
   border-right: 1px solid #d9c9ac;
 }
 
-.benefit-card:last-child {
+.benefit-card:nth-child(3n) {
   border-right: none;
   margin-right: 0;
   padding-right: 0;
 }
 
+.benefit-card:nth-child(n + 4) {
+  border-bottom: none;
+  padding-top: 30px;
+}
+
+/* Number */
+
 .benefit-card span {
   display: block;
-  margin-bottom: 20px;
+  margin-bottom: 17px;
 
   color: #b4883f;
 
@@ -299,23 +310,116 @@ a {
   font-weight: 700;
 }
 
+/* Title */
+
 .benefit-card h3 {
-  margin: 0 0 14px;
+  margin: 0 0 12px;
 
   color: #101b2b;
 
   font-family: "Playfair Display", serif;
-  font-size: 1.45rem;
-  line-height: 1.15;
+  font-size: 1.35rem;
+  line-height: 1.25;
 }
 
+/* Description */
+
 .benefit-card p {
+  max-width: 320px;
   margin: 0;
 
   color: #5f6570;
 
-  font-size: 0.95rem;
-  line-height: 1.6;
+  font-family: "DM Sans", sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+/* =========================
+   TABLET
+   ========================= */
+
+@media (max-width: 1000px) {
+  .benefits {
+    padding: 85px 7%;
+  }
+
+  .benefit-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .benefit-card {
+    padding: 28px 22px 28px 0;
+    margin-right: 22px;
+
+    border-right: 1px solid #d9c9ac;
+    border-bottom: 1px solid #d9c9ac;
+  }
+
+  .benefit-card:nth-child(3n) {
+    border-right: 1px solid #d9c9ac;
+    margin-right: 22px;
+    padding-right: 22px;
+  }
+
+  .benefit-card:nth-child(even) {
+    border-right: none;
+    margin-right: 0;
+    padding-right: 0;
+    padding-left: 22px;
+  }
+
+  .benefit-card:nth-child(n + 4) {
+    border-bottom: 1px solid #d9c9ac;
+    padding-top: 28px;
+  }
+
+  .benefit-card:nth-child(n + 5) {
+    border-bottom: none;
+  }
+}
+
+/* =========================
+   MOBILE
+   ========================= */
+
+@media (max-width: 600px) {
+  .benefits {
+    padding: 70px 6%;
+  }
+
+  .benefits h2 {
+    font-size: clamp(2.3rem, 9vw, 3.5rem);
+  }
+
+  .benefit-grid {
+    grid-template-columns: 1fr;
+    margin-top: 30px;
+  }
+
+  .benefit-card,
+  .benefit-card:nth-child(3n),
+  .benefit-card:nth-child(even),
+  .benefit-card:nth-child(n + 4),
+  .benefit-card:nth-child(n + 5) {
+    padding: 24px 0;
+    margin: 0;
+
+    border-right: none;
+    border-bottom: 1px solid #d9c9ac;
+  }
+
+  .benefit-card:last-child {
+    border-bottom: none;
+  }
+
+  .benefit-card h3 {
+    font-size: 1.4rem;
+  }
+
+  .benefit-card p {
+    font-size: 0.88rem;
+  }
 }
 
 
